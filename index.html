@@ -1,0 +1,68 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Поймай снежинку 3.0 ❄️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game">
+    <h1>❄️ Поймай снежинку ❄️</h1>
+    
+    <!-- Меню настроек -->
+    <div id="settingsMenu" class="menu-box">
+      <label>Время игры:
+        <select id="setTime">
+          <option value="30">30 секунд</option>
+          <option value="60">60 секунд</option>
+          <option value="0">Бесконечно (∞)</option>
+        </select>
+      </label>
+      
+      <label>Скорость падения:
+        <select id="setSpeed">
+          <option value="slow">Медленно</option>
+          <option value="normal" selected>Нормально</option>
+          <option value="fast">Быстро</option>
+        </select>
+      </label>
+      
+      <label>Бомбы:
+        <select id="setBombs">
+          <option value="0">Нет</option>
+          <option value="0.1">Мало (10%)</option>
+          <option value="0.25">Много (25%)</option>
+        </select>
+      </label>
+      
+      <label>Что ловим:
+        <select id="setItems">
+          <option value="snow">Только снежинки ❄️</option>
+          <option value="mix" selected>Микс ❄️⭐🎁</option>
+        </select>
+      </label>
+      
+      <button id="startBtn" style="margin-top: 15px;">Играть</button>
+    </div>
+
+    <!-- Игровой интерфейс (скрыт до старта) -->
+    <div id="gameUI" class="hidden">
+      <div class="hud">
+        <span>Счёт: <b id="score">0</b></span>
+        <span>Время: <b id="time">30</b></span>
+        <span>Рекорд: <b id="best">0</b></span>
+      </div>
+      <div id="field" class="field"></div>
+      <button id="stopBtn" style="background: linear-gradient(180deg, #ffa8a8, #ff5e5e); color: #fff;">Закончить</button>
+    </div>
+
+    <!-- Экран результатов -->
+    <div id="overlay" class="overlay hidden">
+      <p id="resultText"></p>
+      <button id="restartBtn">В меню</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
